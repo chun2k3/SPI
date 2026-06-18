@@ -1,0 +1,26 @@
+C:/Users/vantr/OneDrive/Desktop/SPI/tb.v {1 {vlog -work work -vopt -stats=none C:/Users/vantr/OneDrive/Desktop/SPI/tb.v
+QuestaSim vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module tb
+
+Top level modules:
+	tb
+
+} {} {}} C:/Users/vantr/OneDrive/Desktop/SPI/SPI_S.v {1 {vlog -work work -vopt -stats=none C:/Users/vantr/OneDrive/Desktop/SPI/SPI_S.v
+QuestaSim vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module SPI_S_CU
+-- Compiling module SPI_S_DP
+-- Compiling module SPI_S
+
+Top level modules:
+	SPI_S
+
+} {} {}} C:/Users/vantr/OneDrive/Desktop/SPI/SPI_M.v {1 {vlog -work work -vopt -stats=none C:/Users/vantr/OneDrive/Desktop/SPI/SPI_M.v
+QuestaSim vlog 10.7c Compiler 2018.08 Aug 18 2018
+-- Compiling module SPI_M_CU
+-- Compiling module SPI_M_DP
+-- Compiling module SPI_M
+
+Top level modules:
+	SPI_M
+
+} {} {}}
